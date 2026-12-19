@@ -24,7 +24,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir app
-          unzip -q yeniii.zip -d app
+          unzip -q yeni*.zip -d app
           if [ ! -f app/pubspec.yaml ]; then
             d=$(dirname "$(find app -maxdepth 2 -name pubspec.yaml | head -1)")
             mv "$d"/* app/ || true
